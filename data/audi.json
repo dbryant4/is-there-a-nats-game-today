@@ -1,10 +1,16 @@
 {
-  "lastUpdated": "2026-12-04T05:50:40.769Z",
-  "eventsToday": [],
+  "lastUpdated": "2026-12-05T13:12:30.781Z",
+  "eventsToday": [
+    {
+      "title": "Gainbridge Super League Semifinals: DC Power FC vs. Sporting JAX",
+      "startISO": "2026-12-05T18:00:00.000Z",
+      "endISO": "2026-12-05T20:30:00.000Z"
+    }
+  ],
   "nextEvent": {
     "title": "Gainbridge Super League Semifinals: DC Power FC vs. Sporting JAX",
     "startISO": "2026-12-05T18:00:00.000Z",
     "endISO": "2026-12-05T20:30:00.000Z",
-    "isToday": false
+    "isToday": true
   }
 }
