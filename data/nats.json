@@ -1,4 +1,10 @@
 {
-  "lastUpdated": "2026-12-20T10:43:05.451Z",
-  "nextEvent": null
+  "lastUpdated": "2026-12-21T11:41:52.496Z",
+  "nextEvent": {
+    "isToday": false,
+    "isHome": false,
+    "opponent": "Houston Astros",
+    "venue": "CACTI Park of the Palm Beaches",
+    "dateISO": "2027-02-19T23:05:00Z"
+  }
 }
